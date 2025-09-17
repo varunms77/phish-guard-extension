@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "PhishGuard",
+  "short_name": "PhishGuard",
+  "version": "1.0",
+  "description": "Detects and blocks phishing attempts in real time.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "PhishGuard"
+  },
+  "icons": {
+    "16": "favicon.ico",
+    "48": "logo192.png",
+    "128": "logo512.png"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://localhost:4000/*"
+  ]
+}
